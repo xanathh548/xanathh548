@@ -12,7 +12,7 @@
       <p>Write your bio paragraphs here.</p>
     </td>
     <td valign="top" width="40%">
-      <img src="link-to-your-image.jpg" alt="Profile banner" width="100%" />
+      <img src="github photo booth strip.png" alt="Profile banner" width="100%" />
     </td>
   </tr>
 </table>
