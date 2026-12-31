@@ -9,10 +9,14 @@
       <p>stack: HTML · CSS · c++ · python · typescript</p>
       <p>
         <a href="https://github.com/xanathh548">github</a> · 
-        <a href="https://linkedin.com">linkedin</a>
+        <a href="https://www.linkedin.com/in/xanathh/">linkedin</a>
       </p>
-      <p>Currently building out @headstartfellows website alongside with Jasmine!
-        Currently a first-year studying CS; I always saw it as a form of art and another tongue to master.
+      <p>
+        Hi there!˚ ༘ ೀ⋆｡˚ 
+Currently building out @headstartfellows website alongside Jasmine! 
+        I'm a first-year CS student. I’m focused on learning how business strategy and digital tools come together to create smarter, more impactful solutions. Right now, I’m expanding my technical foundation through online courses and side projects that explore coding, data, and product development. I’m especially interested in pursuing opportunities in product management and business strategy within tech.
+
+I love collaborating with others who are passionate about tech, business, and entrepreneurship!
       </p>
     </td>
     <td valign="top" width="40%">
