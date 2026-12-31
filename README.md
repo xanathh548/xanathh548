@@ -13,8 +13,9 @@
       </p>
       <p>
         Hi there!˚ ༘ ೀ⋆｡˚ 
-Currently building out @headstartfellows website alongside Jasmine! 
-        I'm a first-year CS student. I’m focused on learning how business strategy and digital tools come together to create smarter, more impactful solutions. Right now, I’m expanding my technical foundation through online courses and side projects that explore coding, data, and product development. I’m especially interested in pursuing opportunities in product management and business strategy within tech.
+        
+I'm currently building out the @headstartfellows website alongside Jasmine! 
+        I'm a first-year CS student. I’m focused on learning how business strategy and digital tools come together to create smarter, more impactful solutions. Right now, I’m strengthening my technical foundation through online courses and side projects in coding, data, and product development. I’m especially interested in pursuing opportunities in product management and business strategy within tech.
 
 I love collaborating with others who are passionate about tech, business, and entrepreneurship!
       </p>
