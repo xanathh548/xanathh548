@@ -20,7 +20,7 @@ My name is Xanath, and I'm a freshman at CUNY City College, majoring in Computer
         
 In my free time, I love visiting new cafes, pop-ups, or journaling! I'm currently suffering from a lack of anime to watch, so if you have any recommendations, send them my way! 🍿📺
         
-  I’m focused on learning how business strategy and digital tools come together to create smarter, more impactful solutions. Right now, I’m expanding my technical foundation through online courses and side projects that explore coding, data, and product development. I’m especially interested in pursuing opportunities in product management and business strategy within tech.
+  Right now, I’m expanding my technical foundation through online courses and side projects that explore coding, data, and product development. I’m especially interested in pursuing opportunities in product management and business strategy within tech.
 
   </p>
     </td>
