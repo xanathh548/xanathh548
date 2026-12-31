@@ -8,10 +8,12 @@
       <p>building things we need or that we (mainly I) like </p>
       <p>stack: HTML · CSS · c++ · python · typescript</p>
       <p>
-        <a href="https://github.com">github</a> · 
+        <a href="https://github.com/xanathh548">github</a> · 
         <a href="https://linkedin.com">linkedin</a>
       </p>
-      <p>Will add bio in here soon </p>
+      <p>Currently building out @headstartfellows website alongside with Jasmine!
+        Currently a first-year studying CS; I always saw it as a form of art and another tongue to master.
+      </p>
     </td>
     <td valign="top" width="40%">
       <img src="github photo booth strip.png" alt="Profile banner" width="100%" />
